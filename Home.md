@@ -12,13 +12,11 @@ Las termografías son una fuente de información rica y rápida, valiosa en tare
 [Sobre vuelo en la Estacada. Reconstrucción usando imágenes tomadas con cámara térmica](https://youtu.be/a9CtrBBF1-s)
 
 
-![alt-text-1](images/cont_01_02.jpg?raw=true "01-02") ![alt-text-2](images/cont_01_03.jpg "01-03") 
 
-![alt-text-2](images/cont_01_04.jpg "01-04") ![alt-text-2](images/cont_01_05.jpg "01-05")
 
  
 
-| First Header  | Second Header |
+|   |  |
 | ------------- | ------------- |
 | ![](images/cont_01_02.jpg "01-02")  | ![](images/cont_01_03.jpg "01-03")  |
 | ![](images/cont_01_04.jpg "01-04")  | ![](images/cont_01_05.jpg "01-05")  |
