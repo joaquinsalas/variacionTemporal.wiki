@@ -8,6 +8,13 @@ Las termografías son una fuente de información rica y rápida, valiosa en tare
 
 <img src = 'variacionTemporal/images/falcon.jpg'>
 
+<img src = 'variacionTemporal.wiki/images/falcon.jpg'>
+
+<img src = 'variacionTemporal.wiki.git/images/falcon.jpg'>
+
+<img src = 'variacionTemporal.wiki/blob/master/images/falcon.jpg'>
+
+
 
 
 
