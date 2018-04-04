@@ -6,6 +6,9 @@ Las termografías son una fuente de información rica y rápida, valiosa en tare
 ![Alt text](https://github.com/joaquinsalas/variacionTemporal/images/falcon.jpg?raw=true "Title")
 
 
+
+<img src = 'images/falcon.jpg'>
+
 <img src = 'variacionTemporal/images/falcon.jpg'>
 
 <img src = 'variacionTemporal.wiki/images/falcon.jpg'>
