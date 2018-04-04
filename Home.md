@@ -57,28 +57,25 @@ Nuestro objetivo es instaurar un nuevo proceso mediante el cual se puede obtener
 ## Resultados
 
 
-1 ** Descripción de la Misión. **
-Para los experimentos que informamos en este documento, volamos siete veces sobre el área experimental después de un vuelo escalonado antipodal en un área de aproximadamente 800m $\times$ 800m.  Cada pase toma el UAS durante aproximadamente 7 minutos. Durante la misión, nuestro UAV intenta volar a una altura constante de 150 m sobre el nivel del suelo (AGL).
+1 **Descripción de la Misión.** Para los experimentos que informamos en este documento, volamos siete veces sobre el área experimental después de un vuelo escalonado antipodal en un área de aproximadamente 800m X 800m.  Cada pase toma el UAS durante aproximadamente 7 minutos. Durante la misión, nuestro UAV intenta volar a una altura constante de 150 m sobre el nivel del suelo (AGL).
 
 
 
-2 ** Calibración de la cámara. **
-La calibración de la cámara resultó en una distancia focal de $ f = 827.113 $ píxeles y un centro de proyección en
-$ \mbc = (332.12, 242.84) $ píxeles con una incertidumbre de $ \sigma_f = 1.45 $ píxeles y $ \sigma_{\mbc} = (0.62, 0.69) $ píxeles.
+2 **Calibración de la cámara.** La calibración de la cámara resultó en una distancia focal de  _f = 827.113 _ píxeles y un centro de proyección en  (332.12, 242.84)  píxeles con una incertidumbre de sigma_f = 1.45  píxeles y  sigma_c = (0.62, 0.69)  píxeles.
 
 
-3 ** Reconstrucciones 3D. ** Para la reconstrucción en 3D, utilizamos Pix4D \cite {pix4d} debido a su capacidad para producir puntos de nube más densos y mapas de elevación digital (DEM) más precisos en relación con otras herramientas como PhotoScan y OpenDroneMap \cite {schwind2016comparing}.
+3 **Reconstrucciones 3D.** Para la reconstrucción en 3D, utilizamos Pix4D debido a su capacidad para producir puntos de nube más densos y mapas de elevación digital (DEM) más precisos en relación con otras herramientas como PhotoScan y OpenDroneMap.
 
 
 
 
 
-4 ** Radiancia Térmica.** Usando la nube de puntos y los parámetros para cada posición y orientación de la cámara, obtenemos, para cada circuito volado, el conjunto de intensidades de imagen asociadas con cada punto observable en la reconstrucción.
+4 **Radiancia Térmica.** Usando la nube de puntos y los parámetros para cada posición y orientación de la cámara, obtenemos, para cada circuito volado, el conjunto de intensidades de imagen asociadas con cada punto observable en la reconstrucción.
 
-5 ** Registro de Ortomosaicos.** Registramos los ortomosaicos usando un enfoque piramidal con tres niveles. 
+5 **Registro de Ortomosaicos.** Registramos los ortomosaicos usando un enfoque piramidal con tres niveles. 
 
-6 ** Inercia Térmica.** La diferencia final en intensidad corresponde a la resta entre los ortomosaicos registrados para cada uno de los circuitos con respecto al primero. La media y la desviación estándar de estas diferencias es
-$ \{$ (110.9, 69.7), (161.5, 72.0), (278.1, 82.7), (277.9, 82.5), (328.1, 102.4), (346.0, 101.7) $ \} $, respectivamente. 
+6 **Inercia Térmica.** La diferencia final en intensidad corresponde a la resta entre los ortomosaicos registrados para cada uno de los circuitos con respecto al primero. La media y la desviación estándar de estas diferencias es
+{ (110.9, 69.7), (161.5, 72.0), (278.1, 82.7), (277.9, 82.5), (328.1, 102.4), (346.0, 101.7) }, respectivamente. 
  
 
 |   |  |
