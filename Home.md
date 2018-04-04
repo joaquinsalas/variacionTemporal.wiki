@@ -6,7 +6,7 @@ Las termografías son una fuente de información rica y rápida, valiosa en tare
  ![UAV Falcon](images/falcon.jpg?raw=true "Title")
 
 
-<img src = 'images/falcon.jpg'>
+<img alt = "hola" src = 'images/falcon.jpg'>
 
 <img src = 'variacionTemporal/images/falcon.jpg'>
 
