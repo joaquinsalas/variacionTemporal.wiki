@@ -6,7 +6,7 @@ Las termografías son una fuente de información rica y rápida, valiosa en tare
 ![Alt text](images/falcon.jpg?raw=true "Title")
 
 
-<img src = 'images/falcon.png'>
+<img src = 'images/falcon.jpg'>
 
 
 
