@@ -10,6 +10,17 @@ Instituto Politécnico Nacional, CICATA Querétaro, Cerro Blanco 141, Colinas de
 
 Las termografías son una fuente de información rica y rápida, valiosa en tareas de agricultura de precisión, como la evaluación del estrés de los cultivos, el análisis de enfermedades de las plantas y la evaluación de la humedad del suelo. Tradicionalmente, los practicantes obtienen la temperatura del suelo _in-situ_ o usan satélites y otros métodos aerotransportados, que son costosos y tienen baja resolución espacial y temporal. En este informe, presentamos un método para el seguimiento a corto plazo de la variación temporal de la radiancia térmica con el uso de un sistema aéreo no tripulado (UAS). En nuestro enfoque, retro-proyectamos la reconstrucción espacial obtenida con la estructura del movimiento (SfM) para estimar la radiación térmica correspondiente a las estructuras tridimensionales. Luego, registramos los ortomosaicos resultantes usando un esquema piramidal. Usamos la primera nube de puntos como referencia fija a medida que nuevos ortomosaicos están disponibles. Finalmente, estimamos la dinámica de la radiación térmica usando la diferencia de las medidas de intensidad entre los ortomosaicos registradas.
 
+
+#Introducción
+
+Existe un amplio espectro de aplicaciones donde se puede explotar el uso de un Sistema Aéreo No Tripulado (UAS). Estas incluyen tareas tales como fotografía aérea, topografía, inspección de tuberías, monitoreo del tráfico urbano, incendios forestales o la evaluación general de incendios, observaciones de hábitats naturales, operaciones de búsqueda y rescate, entrega remota de paquetes, estimación de exhalaciones, y muestreo de gases volcánicos, por nombrar solo algunos.
+Debido a los beneficios potenciales, hay esfuerzos importantes en curso para aplicar los datos generados por UAS hacia lo que se conoce como _agricultura de precisión_.
+
+En este proyecto, hemos desarrollado un sistema basado en un UAS para obtener la evolución de la radiancia térmico del suelo.  Nuestra contribución es que, hasta donde sabemos, el nuestro es la primera vez que se reporta un flujo de trabajo completo que utilizando un UAS pueda obtener la dinámica de la radiación térmica del suelo. Al usar un conjunto de imágenes capturadas con una cámara térmica, estimamos los parámetros relacionados con el movimiento de la cámara y la estructura de la escena. Luego, usando una aproximación de la posición de un punto particular  en la escena, estimamos su radiación térmica. Los valores de radiancia se incorporan a la nube de puntos y se utilizan para generar un ortomosaico. Después de su registro, la diferencia entre un ortomosaico fijo, utilizado como referencia, y un ortomosaico actual se utiliza para caracterizar la dinámica de radiancia.
+
+
+![sistema](images/systemGood.jpg?raw=true "Sistema Implementado")
+
  ![falcon](images/falcon.jpg?raw=true "UAV Falcon usado en el proyecto")
 
 
