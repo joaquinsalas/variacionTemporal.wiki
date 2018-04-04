@@ -2,7 +2,7 @@
 # Variación Temporal de Características de la Capa Vegetal usando Vehículos Aéreos no Tripulados
 
 | Othón González  | Mariano Lizarraga  | Joaquín Salas |
-| ------------- | ------------- |
+| ------------- | ------------- |------------- |
 | IPN  | MathWorks  |IPN|
 Instituto Politécnico Nacional, CICATA Querétaro, Cerro Blanco 141, Colinas del Cimatario, Querétaro, CP 76090, _salas@ieee.org_
 
