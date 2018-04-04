@@ -9,7 +9,7 @@ Las termografías son una fuente de información rica y rápida, valiosa en tare
  ![Mision](images/mission.jpg?raw=true "Misión alrededor de un campo de cultivo")
 
 
-[linkname](https://youtu.be/a9CtrBBF1-s)
+[Sobre vuelo en la Estacada. Reconstrucción usando imágenes tomadas con cámara térmica](https://youtu.be/a9CtrBBF1-s)
 
 
 
