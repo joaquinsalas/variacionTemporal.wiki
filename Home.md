@@ -17,7 +17,9 @@ Las termografías son una fuente de información rica y rápida, valiosa en tare
 ![alt-text-2](images/cont_01_04.jpg "01-04") ![alt-text-2](images/cont_01_05.jpg "01-05")
 
  
-
+Solarized dark             |  Solarized Ocean
+:-------------------------:|:-------------------------:
+![](images/cont_01_06.jpg "01-06")  |  ![](images/cont_01_07.jpg "01-07")
 
 
 
